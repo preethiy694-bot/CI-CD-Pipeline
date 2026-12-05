@@ -419,5 +419,5 @@ st.markdown("""
     </p>
 </div>
 """, unsafe_allow_html=True)
-# Pipeline Guard AI - Hook Testing
+# Testing Pipeline Guard AI dashboard
 
